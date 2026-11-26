@@ -46,6 +46,7 @@ The project does not use JavaScript.
 |-- gallery.html
 |-- index.html
 |-- menu.html
+|-- .gitignore
 |-- assets/
 |   |-- images/
 |   `-- logo/
@@ -70,15 +71,15 @@ Add project screenshots here when they are available. No screenshot files are cu
 
 ## Live Website
 
-Coming Soon
+[Visit BAITHAK Café & Bistro](https://baithak-cafe-bistro.vercel.app/)
 
 ## GitHub Repository
 
-Coming Soon
+[BAITHAK-Cafe-Bistro](https://github.com/Maaj22/BAITHAK-Cafe-Bistro)
 
 ## How to Run Locally
 
-1. Download and extract the project ZIP, or clone the repository once its URL is available.
+1. Clone the available [GitHub repository](https://github.com/Maaj22/BAITHAK-Cafe-Bistro), or download and extract the project ZIP.
 2. Open the project folder in Visual Studio Code.
 3. In the project folder terminal, install the dependencies:
 
@@ -92,7 +93,7 @@ Coming Soon
    .\node_modules\.bin\tailwindcss.cmd -i .\src\input.css -o .\src\output.css
    ```
 
-5. Open `src/index.html` in a browser to view the home page.
+5. Open `index.html` in a browser to view the home page.
 
 ## Design Direction
 
