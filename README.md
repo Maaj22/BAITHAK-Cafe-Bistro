@@ -41,25 +41,23 @@ The project does not use JavaScript.
 
 ```text
 .
+|-- about.html
+|-- contact.html
+|-- gallery.html
+|-- index.html
+|-- menu.html
 |-- assets/
 |   |-- images/
-|   |-- logo/
-|   `-- unused_img/
-|-- src/
-|   |-- about.html
-|   |-- contact.html
-|   |-- gallery.html
-|   |-- index.html
-|   |-- input.css
-|   |-- menu.html
-|   `-- output.css
+|   `-- logo/
 |-- package.json
 |-- package-lock.json
+|-- src/
+|   |-- input.css
+|   `-- output.css
 `-- README.md
 ```
 
-`src/output.css` is the generated stylesheet linked by the pages. The `assets/unused_img/` folder contains images that are currently not referenced by the website.
-
+`src/output.css` is the generated stylesheet linked by all five pages.
 ## Screenshots
 
 Add project screenshots here when they are available. No screenshot files are currently included.
